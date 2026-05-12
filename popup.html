@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Google Search Results Extractor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Google Results Extractor</h1>
+
+  <!-- Auto-refreshing snapshot of the content script's state. -->
+  <pre id="status">loading…</pre>
+
+  <div class="row">
+    <button id="start"  title="Wipe stored results, restart from page 1">Start</button>
+    <button id="resume" title="Continue from the saved lastStart">Resume</button>
+    <button id="stop"   title="Stop after the current page finishes">Stop</button>
+  </div>
+
+  <div class="row">
+    <button id="dump"  title="Save aggregated results as JSON">Download JSON</button>
+    <button id="reset" class="danger" title="Forget all collected results">Reset</button>
+  </div>
+
+  <p class="hint">
+    Open this on a <code>google.com/search</code> tab.<br>
+    The script reuses your normal Google session — no separate login.
+  </p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* popup.css — compact toolbar UI, no theming knobs by design. */
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 12px;
+  width: 280px;
+}
+
+h1 {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+/* The status panel mirrors the content script's state object verbatim,
+   so a monospace block makes alignment readable. */
+#status {
+  font-size: 12px;
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  margin: 0 0 8px;
+  max-height: 140px;
+  overflow: auto;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+button {
+  flex: 1;
+  padding: 6px 4px;
+  cursor: pointer;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  border-radius: 4px;
+}
+
+button:hover { background: #eee; }
+button.danger { background: #fdd; border-color: #f5a; }
+
+.hint {
+  color: #666;
+  font-size: 11px;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+code {
+  background: #eee;
+  padding: 1px 4px;
+  border-radius: 2px;
+}

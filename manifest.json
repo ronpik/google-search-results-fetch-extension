@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Google Search Results Extractor",
+  "version": "0.1.0",
+  "description": "Walk Google SERP pages for a query, aggregate organic results, and save them as a single JSON file.",
+  "permissions": ["storage", "downloads"],
+  "host_permissions": ["https://www.google.com/*"],
+  "action": {
+    "default_title": "Google Search Results Extractor",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/search*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
